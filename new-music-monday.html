@@ -31,7 +31,7 @@ nav a:hover{color:var(--accent2);}
 nav a.active{color:var(--accent2);}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px;}
 .btn{display:inline-block;padding:12px 26px;border-radius:8px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.9rem;border:1px solid transparent;cursor:pointer;}
-.btn-solid{background:var(--accent);color:#fff;}
+.btn-solid{background:#8B5CF6;color:#FFFFFF;}.btn-solid:hover{background:#A855F7;color:#FFFFFF;}.btn-outline:hover{background:#8B5CF6;color:#FFFFFF;}
 .btn-dark{background:var(--surface2);color:var(--text);border-color:var(--border);}
 .btn-outline{background:transparent;color:var(--accent2);border-color:var(--accent);}
 .hero{text-align:center;padding:64px 20px 40px;}
@@ -82,7 +82,7 @@ footer .brand{color:var(--text);margin-bottom:8px;}
 <div><div class="brand-small">Coalition DJs · Weekly Showcase</div><div class="brand"><span>New Music</span> Mondays</div></div>
 <nav><a href="index.html">Home</a><a href="new-music-monday.html" class="active">New Music Monday</a><a href="anniversary.html">Anniversary</a><a href="gallery.html">Gallery</a><a href="#signup">Sign Up</a></nav>
 </div>
-<div class="cta-row"><a class="btn btn-solid" href="#signup">Sign Up To Perform</a><a class="btn btn-outline" href="mailto:djfilthyrichinfo@gmail.com">Email DJ Filthy Rich</a></div>
+<div class="cta-row"><a class="btn btn-solid" href="#signup">Sign Up To Perform</a></div>
 </div></header>
 
 <div class="hero wrap">
@@ -119,11 +119,11 @@ footer .brand{color:var(--text);margin-bottom:8px;}
 </div>
 </section>
 
-<section class="wrap"><div class="banner"><div class="eyebrow">Featured</div><h3>Killer Mike on New Music Mondays</h3><p>Killer Mike speaks on how essential Coalition DJs' New Music Mondays is</p><a href="https://www.instagram.com/reel/DavW6m8q2g3/" target="_blank" rel="noopener"><img src="nmm-killer-mike-speech.jpg" alt="Killer Mike speaking on New Music Mondays" loading="lazy" style="max-width:100%;height:auto;border-radius:12px;display:block;margin:14px 0;"></a><a class="btn btn-solid" href="https://www.instagram.com/reel/DavW6m8q2g3/" target="_blank" rel="noopener">Watch the clip</a></div></section><section class="wrap" id="signup">
+<section class="wrap"><div class="banner"><div class="eyebrow">Featured</div><h3>Killer Mike on New Music Mondays</h3><p>Killer Mike speaks on how essential Coalition DJs' New Music Mondays is</p><p><a href="gallery.html" style="color:var(--accent2);">Killer Mike on New Music Mondays — see it in the gallery</a></p></div></section><section class="wrap" id="signup">
 <div class="card" style="max-width:880px;">
 <div class="eyebrow">Sign Up</div>
 <h2>Performance Signup</h2>
-<p class="sub" style="margin-bottom:20px;color:var(--muted);">Fill this in and send it by email. Signup and contact email: <a href="mailto:djfilthyrichinfo@gmail.com" style="color:var(--accent2);">djfilthyrichinfo@gmail.com</a></p>
+<p class="sub" style="margin-bottom:20px;color:var(--muted);">Fill this in to sign up.</p>
 <form id="signupForm">
 <div class="field"><label for="artist">Artist Name</label><input id="artist" name="artist" required></div>
 <div class="field"><label for="email">Your Email</label><input id="email" name="email" type="email" required></div>
@@ -134,9 +134,9 @@ footer .brand{color:var(--text);margin-bottom:8px;}
 <label class="radio-card"><input type="radio" name="pkg" value="$100 Package - 1 song"><span><strong>$100 Package</strong><br><span style="color:var(--muted);">1 song</span></span></label></div>
 <div class="field"><label for="music">Link To Your Music</label><input id="music" name="music" placeholder="https://"></div>
 <div class="field"><label for="msg">Anything Else</label><textarea id="msg" name="msg" rows="4"></textarea></div>
-<button class="btn btn-solid" type="submit">Send Signup By Email</button>
+<button class="btn btn-solid" type="submit">Send Signup</button>
 <p id="formStatus" class="note" role="status"></p>
-<p class="note">Your signup is sent to djfilthyrichinfo@gmail.com. You can also email djfilthyrichinfo@gmail.com directly.</p>
+<p class="note">Your signup will be confirmed by email.</p>
 </form>
 </div>
 </section>
@@ -152,7 +152,7 @@ footer .brand{color:var(--text);margin-bottom:8px;}
 <footer id="contact"><div class="wrap">
 <div class="brand"><span>New Music</span> Mondays</div>
 <p>New music, every Monday — hosted by DJ Filthy Rich with the Coalition DJs.</p>
-<p style="margin-top:10px;">Contact / signup: <a href="mailto:djfilthyrichinfo@gmail.com" style="color:var(--accent2);">djfilthyrichinfo@gmail.com</a></p>
+<p style="margin-top:10px;"><a href="#signup" style="color:var(--accent2);">Sign up to perform</a></p>
 <p class="socials"><a href="https://www.instagram.com/dj_filthyrich" target="_blank" rel="noopener">@dj_filthyrich</a><a href="https://www.instagram.com/coalitiondjsatl" target="_blank" rel="noopener">@coalitiondjsatl</a><a href="https://www.instagram.com/newmusicmondaysatl" target="_blank" rel="noopener">@newmusicmondaysatl</a></p>
 <p style="margin-top:14px;font-size:.85rem;">&copy; 2026 New Music Mondays. All rights reserved.</p>
 </div></footer>
@@ -163,7 +163,7 @@ var target=nextMonday8pm();
 var nm=document.getElementById('nextMonday');if(nm){nm.textContent='Next showcase: Monday, '+target.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});}
 function tick(){var diff=target-new Date();if(diff<0){target=nextMonday8pm();diff=target-new Date();}var days=Math.floor(diff/86400000);var hours=Math.floor(diff%86400000/3600000);var mins=Math.floor(diff%3600000/60000);var secs=Math.floor(diff%60000/1000);var el=document.getElementById('countdown');if(el){el.textContent='Countdown: '+days+'d '+hours+'h '+mins+'m '+secs+'s';}}
 tick();setInterval(tick,1000);
-document.getElementById('signupForm').addEventListener('submit',function(e){e.preventDefault();var f=e.target;var btn=f.querySelector('button[type="submit"]');var status=document.getElementById('formStatus');btn.disabled=true;btn.textContent='Sending…';if(status)status.textContent='Sending…';var payload={'Artist Name':document.getElementById('artist').value,'Email':document.getElementById('email').value,'Instagram Handle':document.getElementById('instagram').value,'Phone Number':document.getElementById('phone').value,'Package':document.querySelector('input[name="pkg"]:checked').value,'Music Link':document.getElementById('music').value,'Message':document.getElementById('msg').value,'_subject':'New Music Monday Signup','_template':'table'};fetch('https://formsubmit.co/ajax/djfilthyrichinfo@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)}).then(function(r){if(!r.ok)throw new Error('Request failed');return r.json();}).then(function(){f.innerHTML="<p style='font-size:1.1rem;'>You're in — we got your signup. Check your email for next steps.</p>";}).catch(function(){btn.disabled=false;btn.textContent='Send Signup By Email';if(status)status.textContent='Something went wrong — please email djfilthyrichinfo@gmail.com directly to sign up.';});});
+document.getElementById('signupForm').addEventListener('submit',function(e){e.preventDefault();var f=e.target;var btn=f.querySelector('button[type="submit"]');var status=document.getElementById('formStatus');btn.disabled=true;btn.textContent='Sending…';if(status)status.textContent='Sending…';var payload={'Artist Name':document.getElementById('artist').value,'Email':document.getElementById('email').value,'Instagram Handle':document.getElementById('instagram').value,'Phone Number':document.getElementById('phone').value,'Package':document.querySelector('input[name="pkg"]:checked').value,'Music Link':document.getElementById('music').value,'Message':document.getElementById('msg').value,'_subject':'New Music Monday Signup','_template':'table'};fetch('https://formsubmit.co/ajax/djfilthyrichinfo@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)}).then(function(r){if(!r.ok)throw new Error('Request failed');return r.json();}).then(function(){f.innerHTML="<p style='font-size:1.1rem;'>You're in — we got your signup. Check your email for next steps.</p>";}).catch(function(){btn.disabled=false;btn.textContent='Send Signup';if(status)status.textContent='Something went wrong — please try again.';});});
 </script>
 </body>
 </html>
