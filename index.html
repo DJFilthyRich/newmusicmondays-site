@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Music Mondays — Hosted by DJ Filthy Rich</title>
+<meta name="description" content="New Music Mondays: the weekly artist showcase hosted by DJ Filthy Rich with the Coalition DJs. Sign up to perform.">
+<style>
+  :root {
+    --bg: #0a0a0f;
+    --surface: #14141d;
+    --surface-2: #1c1c28;
+    --text: #f2f2f5;
+    --muted: #a7a7b8;
+    --accent: #ffb02e;
+    --accent-2: #ff5e3a;
+    --border: #2a2a3a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  header {
+    text-align: center;
+    padding: 72px 20px 56px;
+    background: radial-gradient(ellipse at top, #23233a 0%, var(--bg) 65%);
+    border-bottom: 1px solid var(--border);
+  }
+  .kicker {
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    color: var(--accent);
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-size: clamp(2.4rem, 7vw, 4.5rem);
+    line-height: 1.05;
+    font-weight: 900;
+    text-transform: uppercase;
+  }
+  h1 .mondays { color: var(--accent); }
+  .host-line {
+    margin-top: 16px;
+    font-size: 1.15rem;
+    color: var(--muted);
+  }
+  .host-line strong { color: var(--text); }
+  .cta {
+    display: inline-block;
+    margin-top: 30px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: #111;
+    font-weight: 800;
+    font-size: 1.05rem;
+    padding: 14px 34px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .cta:hover { text-decoration: none; opacity: 0.92; }
+
+  main { max-width: 960px; margin: 0 auto; padding: 48px 20px 64px; }
+  section { margin-bottom: 56px; }
+  h2 {
+    font-size: 1.6rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 16px;
+  }
+  h2::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 4px;
+    background: var(--accent);
+    margin-top: 8px;
+    border-radius: 2px;
+  }
+  p.lead { color: var(--muted); font-size: 1.05rem; max-width: 720px; }
+
+  .tiers {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    margin-top: 24px;
+  }
+  .tier {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 28px 24px;
+  }
+  .tier.featured { border-color: var(--accent); background: var(--surface-2); }
+  .tier .price { font-size: 2.2rem; font-weight: 900; }
+  .tier .price span { font-size: 0.95rem; color: var(--muted); font-weight: 600; }
+  .tier h3 { margin: 6px 0 12px; font-size: 1.1rem; }
+  .tier ul { list-style: none; color: var(--muted); }
+  .tier li { padding: 5px 0 5px 22px; position: relative; }
+  .tier li::before { content: "▸"; position: absolute; left: 0; color: var(--accent); }
+  .tier .cta { margin-top: 20px; padding: 11px 24px; font-size: 0.95rem; }
+
+  .promo {
+    background: linear-gradient(135deg, #2a1e08, #1c1410);
+    border: 1px solid var(--accent);
+    border-radius: 14px;
+    padding: 32px 28px;
+    text-align: center;
+  }
+  .promo h2::after { margin-left: auto; margin-right: auto; }
+  .promo p { color: var(--muted); max-width: 640px; margin: 0 auto; }
+  .promo strong { color: var(--text); }
+
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; margin-top: 24px; }
+  .step { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 24px; }
+  .step .num { font-size: 1.8rem; font-weight: 900; color: var(--accent); }
+  .step h3 { margin: 8px 0 6px; }
+  .step p { color: var(--muted); font-size: 0.95rem; }
+
+  footer {
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 36px 20px 48px;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  footer .brand { color: var(--text); font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="kicker">Every Monday · Atlanta</div>
+  <h1>New Music <span class="mondays">Mondays</span></h1>
+  <p class="host-line">The weekly artist showcase hosted by <strong>DJ Filthy Rich</strong> with the <strong>Coalition DJs</strong></p>
+  <a class="cta" href="mailto:djfilthyrichinfo@gmail.com?subject=New%20Music%20Monday%20Sign%20Up">Sign Up to Perform</a>
+</header>
+
+<main>
+  <section>
+    <h2>The Showcase</h2>
+    <p class="lead">New Music Mondays is where independent artists put their music in front of the Coalition DJs — live, every week. Perform your records, get heard by working DJs, and build your name in the city. Spots are limited each week, so lock yours in early.</p>
+  </section>
+
+  <section>
+    <h2>Performance Packages</h2>
+    <div class="tiers">
+      <div class="tier featured">
+        <div class="price">$300</div>
+        <h3>Full Set + DJ Feedback</h3>
+        <ul>
+          <li>Perform 3 songs (verse and hook each) or 2 full songs</li>
+          <li>Live feedback from the Coalition DJs</li>
+          <li>Your music heard by DJs who break records</li>
+        </ul>
+        <a class="cta" href="mailto:djfilthyrichinfo@gmail.com?subject=New%20Music%20Monday%20Sign%20Up%20%E2%80%94%20%24300%20Package">Book the $300 Package</a>
+      </div>
+      <div class="tier">
+        <div class="price">$100</div>
+        <h3>Single Song</h3>
+        <ul>
+          <li>Perform 1 song</li>
+          <li>Stage time in front of the Coalition DJs and the room</li>
+        </ul>
+        <a class="cta" href="mailto:djfilthyrichinfo@gmail.com?subject=New%20Music%20Monday%20Sign%20Up%20%E2%80%94%20%24100%20Package">Book the $100 Package</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="promo">
+      <h2>Win a Free Anniversary Slot</h2>
+      <p>Artists who sign up for New Music Mondays between now and the <strong>Coalition DJs 19th Anniversary</strong> on <strong>Monday, January 18, 2027</strong> are entered for a chance to perform <strong>free on the main stage</strong> at the anniversary concert. Sign up now and you're in the running.</p>
+      <a class="cta" href="mailto:djfilthyrichinfo@gmail.com?subject=New%20Music%20Monday%20Sign%20Up">Enter by Signing Up</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>How to Sign Up</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Email Us</h3>
+        <p>Send your artist name, the package you want, and links to your music to <a href="mailto:djfilthyrichinfo@gmail.com">djfilthyrichinfo@gmail.com</a>.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>Lock Your Spot</h3>
+        <p>We'll confirm your Monday and your set. Spots fill fast — the sooner you reach out, the sooner you're on stage.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>Perform</h3>
+        <p>Show up ready. Bring your best records and put on for the Coalition DJs.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="brand">New Music Mondays</p>
+  <p>Hosted by DJ Filthy Rich · Coalition DJs</p>
+  <p>Booking &amp; signups: <a href="mailto:djfilthyrichinfo@gmail.com">djfilthyrichinfo@gmail.com</a></p>
+</footer>
+
+</body>
+</html>
