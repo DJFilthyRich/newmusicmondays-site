@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Coalition DJs 19th Anniversary Weekend — New Music Mondays</title>
+<title>Coalition DJs 19th Anniversary Weekend in Atlanta — Jan 16 &amp; 18, 2027</title>
 <meta name="description" content="Coalition DJs 19th Anniversary Weekend in Atlanta — Saturday January 16 and Monday January 18, 2027, hosted with DJ Filthy Rich. Performer packages and anniversary performances.">
 <meta property="og:title" content="Coalition DJs 19th Anniversary Weekend — Jan 16 &amp; 18, 2027">
 <meta property="og:description" content="The Coalition DJs 19th Anniversary Weekend takes over Atlanta on Saturday, January 16 and Monday, January 18, 2027, hosted with DJ Filthy Rich.">
@@ -46,10 +46,6 @@ section{padding:44px 0 8px;}
 .section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);text-transform:uppercase;line-height:1.1;}
 .banner{border-radius:18px;padding:36px 28px;background:linear-gradient(135deg,#1B1035 0%,#050816 60%);border:1px solid var(--border);margin-bottom:22px;}
 .flyer{max-width:100%;height:auto;display:block;border-radius:12px;margin:0 auto 18px;}
-.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;}
-.gcard{background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;}
-.gcard img{width:100%;height:320px;object-fit:cover;display:block;}
-.gcap{padding:12px 14px;color:var(--muted);font-size:.95rem;}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
 @media(max-width:760px){.grid2{grid-template-columns:1fr;}}
 .pkg{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:28px;}
@@ -59,6 +55,11 @@ section{padding:44px 0 8px;}
 .pkg ul{list-style:none;margin:16px 0 22px;color:var(--muted);}
 .pkg li{padding:7px 0;border-bottom:1px solid var(--border);}
 .note{color:var(--muted);font-size:.95rem;margin-top:16px;}
+form .field{margin-bottom:16px;}
+label{display:block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px;color:var(--muted);}
+input,textarea{width:100%;background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:13px;color:var(--text);font-size:1rem;}
+.radio-card{display:flex;gap:10px;align-items:flex-start;background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:14px;margin-bottom:10px;}
+.radio-card input{width:auto;margin-top:4px;}
 footer{border-top:1px solid var(--border);margin-top:56px;padding:36px 0 44px;text-align:left;color:var(--muted);}
 footer .brand{color:var(--text);margin-bottom:8px;}
 .socials{display:flex;gap:16px;flex-wrap:wrap;margin-top:14px;}
@@ -71,7 +72,7 @@ footer .brand{color:var(--text);margin-bottom:8px;}
 <div><div class="brand-small">Coalition DJs · Weekly Showcase</div><div class="brand"><span>New Music</span> Mondays</div></div>
 <nav><a href="index.html">Home</a><a href="new-music-monday.html">New Music Monday</a><a href="anniversary.html" class="active">Anniversary</a><a href="gallery.html">Gallery</a><a href="new-music-monday.html#signup">Sign Up</a></nav>
 </div>
-<div class="cta-row"><a class="btn btn-solid" href="mailto:djfilthyrichinfo@gmail.com?subject=Anniversary%20Performance%20Signup">Anniversary Signup</a><a class="btn btn-outline" href="index.html">Back To New Music Mondays</a></div>
+<div class="cta-row"><a class="btn btn-solid" href="#signup">Anniversary Signup</a><a class="btn btn-outline" href="index.html">Back To New Music Mondays</a></div>
 </div></header>
 <div class="hero wrap">
 <div class="eyebrow">Coalition DJs 19th Anniversary Weekend</div>
@@ -89,13 +90,13 @@ footer .brand{color:var(--text);margin-bottom:8px;}
 <section class="wrap" id="packages">
 <div class="section-head"><div class="eyebrow">Performer Packages</div><h2>Perform At The Anniversary</h2></div>
 <div class="grid2">
-<div class="pkg"><span class="badge">Saturday Stage</span><div class="price" style="margin-top:14px;">$500</div><h3>Saturday Stage — Jan 16, 2027 — $500</h3><p style="color:var(--muted);margin-top:8px;">Venue TBD</p><ul><li>2-song performance</li><li>Artist + 2 guests</li><li>Flyer</li><li>Media opportunities</li><li>Anniversary social promo</li></ul><a class="btn btn-dark" href="mailto:djfilthyrichinfo@gmail.com?subject=Anniversary%20Performance%20Signup">Sign Up — Saturday Stage</a></div>
-<div class="pkg featured"><span class="badge">Main Stage</span><div class="price" style="margin-top:14px;">$1,000</div><h3>Main Stage — Jan 18, 2027 — $1,000</h3><p style="color:var(--muted);margin-top:8px;"><a href="https://www.google.com/maps/search/?api=1&query=Believe+Music+Hall+Atlanta" target="_blank" rel="noopener" style="color:var(--accent2);">Believe Music Hall, Atlanta</a></p><ul><li>2-song performance</li><li>LED visuals</li><li>Artist + 2 guests</li><li>Flyer</li><li>Media opportunities</li><li>Anniversary social promo</li></ul><a class="btn btn-solid" href="mailto:djfilthyrichinfo@gmail.com?subject=Anniversary%20Performance%20Signup">Sign Up — Main Stage</a></div>
+<div class="pkg"><span class="badge">Saturday Stage</span><div class="price" style="margin-top:14px;">$500</div><h3>Saturday Stage — Jan 16, 2027 — $500</h3><p style="color:var(--muted);margin-top:8px;">Venue TBD</p><ul><li>2-song performance</li><li>Artist + 2 guests</li><li>Flyer</li><li>Media opportunities</li><li>Anniversary social promo</li></ul><a class="btn btn-dark" href="#signup">Sign Up — Saturday Stage</a></div>
+<div class="pkg featured"><span class="badge">Main Stage</span><div class="price" style="margin-top:14px;">$1,000</div><h3>Main Stage — Jan 18, 2027 — $1,000</h3><p style="color:var(--muted);margin-top:8px;"><a href="https://www.google.com/maps/search/?api=1&query=Believe+Music+Hall+Atlanta" target="_blank" rel="noopener" style="color:var(--accent2);">Believe Music Hall, Atlanta</a></p><ul><li>2-song performance</li><li>LED visuals</li><li>Artist + 2 guests</li><li>Flyer</li><li>Media opportunities</li><li>Anniversary social promo</li></ul><a class="btn btn-solid" href="#signup">Sign Up — Main Stage</a></div>
 </div>
-<p class="note">Payment: Cash App $DJFilthyRich. Email djfilthyrichinfo@gmail.com to lock your spot.</p>
+<p class="note">Payment: Cash App $DJFilthyRich.</p>
 <p class="note">Artists who sign up for New Music Mondays will be considered for a free main-stage slot at the anniversary — our team will pick from those signups. Signing up does not guarantee a slot.</p>
 </section>
-<section class="wrap"><div class="section-head"><div class="eyebrow">From The Anniversary Stage</div><h2>Featured Anniversary Moments</h2></div><div class="gallery-grid"><div class="gcard"><video controls preload="none" poster="anniv-2chainz-performance.jpg" src="anniv-2chainz-performance.mp4" aria-label="2 Chainz performing at the Coalition DJs 12th Anniversary" style="width:100%;height:auto;display:block;background:#000;"></video><div class="gcap">2 Chainz — Coalition DJs 12th Anniversary</div></div><div class="gcard"><a href="https://www.instagram.com/reel/Dgc_OIku8MD/" target="_blank" rel="noopener"><img src="anniv-ti-let-em-know.jpg" alt="T.I. premieres LET EM KNOW at the Coalition DJs 18th Anniversary" loading="lazy"></a><div class="gcap">T.I. premieres LET EM KNOW — 18th Anniversary</div></div></div></section>
+<section class="wrap"><div class="card" style="text-align:center;"><div class="eyebrow">From The Anniversary Stage</div><h2>Featured Anniversary Moments</h2><p style="color:var(--muted);margin:12px 0 20px;">Watch 2 Chainz, T.I. and more from past Coalition DJs anniversary stages.</p><a class="btn btn-solid" href="gallery.html#anniversary">See performances from the stage →</a></div></section>
 <section class="wrap" id="gallery">
 <div class="card" style="text-align:center;">
 <div class="eyebrow">Anniversary Gallery</div>
@@ -104,20 +105,42 @@ footer .brand{color:var(--text);margin-bottom:8px;}
 <a class="btn btn-solid" href="gallery.html#anniversary">View Anniversary Gallery</a>
 </div>
 </section>
+<section class="wrap" id="signup">
+<div class="card" style="max-width:880px;">
+<div class="eyebrow">Sign Up</div>
+<h2>Anniversary Performance Signup</h2>
+<p style="color:var(--muted);margin:12px 0 20px;">Payment: Cash App $DJFilthyRich.</p>
+<form id="signupForm">
+<div class="field"><label for="artist">Artist Name</label><input id="artist" name="artist" required></div>
+<div class="field"><label for="email">Your Email</label><input id="email" name="email" type="email" required></div>
+<div class="field"><label for="instagram">Instagram Handle</label><input id="instagram" name="instagram" placeholder="@yourhandle"></div>
+<div class="field"><label for="phone">Phone Number</label><input id="phone" name="phone" type="tel"></div>
+<div class="field"><label>Package</label>
+<label class="radio-card"><input type="radio" name="pkg" value="Saturday Stage Jan 16 — $500" checked><span><strong>Saturday Stage — Jan 16, 2027 — $500</strong></span></label>
+<label class="radio-card"><input type="radio" name="pkg" value="Main Stage Jan 18 — $1,000"><span><strong>Main Stage — Jan 18, 2027 — $1,000</strong></span></label>
+</div>
+<div class="field"><label for="music">Link To Your Music</label><input id="music" name="music" placeholder="https://"></div>
+<div class="field"><label for="msg">Anything Else</label><textarea id="msg" name="msg" rows="4"></textarea></div>
+<button class="btn btn-solid" type="submit">Send Signup</button>
+<p id="formStatus" class="note" role="status"></p>
+</form>
+</div>
+</section>
 <section class="wrap">
 <div class="card" style="text-align:center;">
-<div class="eyebrow">Lock Your Spot</div>
-<h2>Anniversary Performance Signup</h2>
-<p style="color:var(--muted);margin:12px 0 20px;">Payment: Cash App $DJFilthyRich. Email djfilthyrichinfo@gmail.com to lock your spot.</p>
-<a class="btn btn-solid" href="mailto:djfilthyrichinfo@gmail.com?subject=Anniversary%20Performance%20Signup">Email To Sign Up</a>
+<div class="eyebrow">For Fans</div>
+<p style="color:var(--muted);margin:12px 0 16px;">Just coming to watch? The 19th Anniversary Weekend is open to fans — follow <a href="https://www.instagram.com/coalitiondjsatl" target="_blank" rel="noopener" style="color:var(--accent2);">@coalitiondjsatl</a> and <a href="https://www.instagram.com/dj_filthyrich" target="_blank" rel="noopener" style="color:var(--accent2);">@dj_filthyrich</a> for ticket and door details.</p>
 </div>
 </section>
 <footer id="contact"><div class="wrap">
 <div class="brand"><span>New Music</span> Mondays</div>
 <p>New music, every Monday — hosted by DJ Filthy Rich with the Coalition DJs.</p>
-<p style="margin-top:10px;">Contact / signup: <a href="mailto:djfilthyrichinfo@gmail.com" style="color:var(--accent2);">djfilthyrichinfo@gmail.com</a></p>
+<p style="margin-top:10px;"><a href="#signup" style="color:var(--accent2);">Sign up to perform</a></p>
 <p class="socials"><a href="https://www.instagram.com/dj_filthyrich" target="_blank" rel="noopener">@dj_filthyrich</a><a href="https://www.instagram.com/coalitiondjsatl" target="_blank" rel="noopener">@coalitiondjsatl</a><a href="https://www.instagram.com/newmusicmondaysatl" target="_blank" rel="noopener">@newmusicmondaysatl</a></p>
 <p style="margin-top:14px;font-size:.85rem;">&copy; 2026 New Music Mondays. All rights reserved.</p>
 </div></footer>
+<script>
+document.getElementById('signupForm').addEventListener('submit',function(e){e.preventDefault();var f=e.target;var btn=f.querySelector('button[type="submit"]');var status=document.getElementById('formStatus');btn.disabled=true;btn.textContent='Sending…';status.textContent='Sending…';var pkg=f.querySelector('input[name="pkg"]:checked');var data={'Artist Name':f.artist.value,'Email':f.email.value,'Instagram Handle':f.instagram.value,'Phone Number':f.phone.value,'Package':pkg?pkg.value:'','Music Link':f.music.value,'Message':f.msg.value,'_subject':'Anniversary Performance Signup','_template':'table'};fetch('https://formsubmit.co/ajax/djfilthyrichinfo@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)}).then(function(r){if(!r.ok)throw new Error('bad');return r.json();}).then(function(){f.innerHTML="<p>You're in — we got your signup. We'll confirm your spot by email.</p>";}).catch(function(){btn.disabled=false;btn.textContent='Send Signup';status.textContent='Something went wrong — please try again.';});});
+</script>
 </body>
 </html>
