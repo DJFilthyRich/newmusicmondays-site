@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>New Music Mondays — Hosted by DJ Filthy Rich</title>
 <meta name="description" content="New Music Mondays: the weekly Monday artist showcase hosted by DJ Filthy Rich with the Coalition DJs. Sign up to perform.">
+<meta property="og:title" content="New Music Mondays — Atlanta's Monday Showcase">
+<meta property="og:description" content="New Music Mondays is Atlanta's weekly Monday artist showcase hosted by DJ Filthy Rich with the Coalition DJs.">
+<meta property="og:image" content="https://newmusicmondays.com/Coalition_DJs_19th_Anniversary_Weekend.png">
+<meta property="og:url" content="https://newmusicmondays.com/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="New Music Mondays — Atlanta's Monday Showcase">
+<meta name="twitter:description" content="New Music Mondays is Atlanta's weekly Monday artist showcase hosted by DJ Filthy Rich with the Coalition DJs.">
+<meta name="twitter:image" content="https://newmusicmondays.com/Coalition_DJs_19th_Anniversary_Weekend.png">
+<link rel="icon" type="image/png" href="Coalition_DJs_19th_Anniversary_Weekend.png">
 <style>
 :root{--bg:#050816;--surface:#11172E;--surface2:#1A2145;--text:#E5E7EB;--muted:#C4B5FD;--accent:#8B5CF6;--accent2:#A855F7;--border:#2E2A5A;}
 *{box-sizing:border-box;margin:0;padding:0;}
@@ -69,6 +79,8 @@ input,textarea{width:100%;background:var(--surface2);border:1px solid var(--bord
 .note{color:var(--muted);font-size:.9rem;margin-top:12px;}
 footer{border-top:1px solid var(--border);margin-top:56px;padding:36px 0 44px;text-align:left;color:var(--muted);}
 footer .brand{color:var(--text);margin-bottom:8px;}
+.socials{display:flex;gap:16px;flex-wrap:wrap;margin-top:14px;}
+.socials a{color:var(--accent2);}
 </style>
 </head>
 <body>
@@ -94,6 +106,7 @@ footer .brand{color:var(--text);margin-bottom:8px;}
 <div class="sub">Hosted by DJ Filthy Rich with the Coalition DJs</div>
 <div class="divider"></div>
 <div class="label">Next Showcase</div>
+<p style="margin-top:8px;"><strong>Every Monday at 8 PM — <a href="https://www.google.com/maps/search/?api=1&query=Stankonia+Studios+677+Antone+St+Atlanta+GA" target="_blank" rel="noopener" style="color:var(--accent2);">Stankonia Studios, 677 Antone St, Atlanta, GA</a></strong><br><span id="nextMonday"></span></p>
 <p style="margin-top:8px;">Every Monday. Slots are booked by email — send your signup to lock in your performance slot.</p>
 <div class="playrow"><a class="play" href="#signup" aria-label="Sign up to perform">&#9654;</a><div><strong>Ready to perform?</strong><br><span style="color:var(--muted);">Choose a package below, then email your signup.</span></div></div>
 <div class="divider"></div>
@@ -170,7 +183,8 @@ footer .brand{color:var(--text);margin-bottom:8px;}
 <div class="field"><label for="music">Link To Your Music</label><input id="music" name="music" placeholder="https://"></div>
 <div class="field"><label for="msg">Anything Else</label><textarea id="msg" name="msg" rows="4"></textarea></div>
 <button class="btn btn-solid" type="submit">Send Signup By Email</button>
-<p class="note">Submitting opens your email app addressed to djfilthyrichinfo@gmail.com with your signup details filled in. You can also email djfilthyrichinfo@gmail.com directly.</p>
+<p id="formStatus" class="note" role="status"></p>
+<p class="note">Your signup is sent to djfilthyrichinfo@gmail.com. You can also email djfilthyrichinfo@gmail.com directly.</p>
 </form>
 </div>
 </section>
@@ -179,10 +193,12 @@ footer .brand{color:var(--text);margin-bottom:8px;}
 <div class="brand"><span>New Music</span> Mondays</div>
 <p>New music, every Monday — hosted by DJ Filthy Rich with the Coalition DJs.</p>
 <p style="margin-top:10px;">Contact / signup: <a href="mailto:djfilthyrichinfo@gmail.com" style="color:var(--accent2);">djfilthyrichinfo@gmail.com</a></p>
+<p class="socials"><a href="https://www.instagram.com/dj_filthyrich" target="_blank" rel="noopener">@dj_filthyrich</a><a href="https://www.instagram.com/coalitiondjsatl" target="_blank" rel="noopener">@coalitiondjsatl</a><a href="https://www.instagram.com/newmusicmondaysatl" target="_blank" rel="noopener">@newmusicmondaysatl</a></p>
 <p style="margin-top:14px;font-size:.85rem;">&copy; 2026 New Music Mondays. All rights reserved.</p>
 </div></footer>
 <script>
-document.getElementById('signupForm').addEventListener('submit',function(e){e.preventDefault();var a=document.getElementById('artist').value;var em=document.getElementById('email').value;var ig=document.getElementById('instagram').value;var ph=document.getElementById('phone').value;var p=document.querySelector('input[name="pkg"]:checked').value;var m=document.getElementById('music').value;var msg=document.getElementById('msg').value;var body='Artist Name: '+a+'\nEmail: '+em+'\nInstagram Handle: '+ig+'\nPhone Number: '+ph+'\nPackage: '+p+'\nMusic Link: '+m+'\nMessage: '+msg;window.location.href='mailto:djfilthyrichinfo@gmail.com?subject='+encodeURIComponent('New Music Mondays Signup - '+a)+'&body='+encodeURIComponent(body);});
+(function(){var d=new Date();var add=(8-d.getDay())%7;if(add===0)add=7;d.setDate(d.getDate()+add);var el=document.getElementById('nextMonday');if(el){el.textContent='Next showcase: Monday, '+d.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});}})();
+document.getElementById('signupForm').addEventListener('submit',function(e){e.preventDefault();var f=e.target;var btn=f.querySelector('button[type="submit"]');var status=document.getElementById('formStatus');btn.disabled=true;btn.textContent='Sending…';if(status)status.textContent='Sending…';var payload={'Artist Name':document.getElementById('artist').value,'Email':document.getElementById('email').value,'Instagram Handle':document.getElementById('instagram').value,'Phone Number':document.getElementById('phone').value,'Package':document.querySelector('input[name="pkg"]:checked').value,'Music Link':document.getElementById('music').value,'Message':document.getElementById('msg').value,'_subject':'New Music Monday Signup','_template':'table'};fetch('https://formsubmit.co/ajax/djfilthyrichinfo@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)}).then(function(r){if(!r.ok)throw new Error('Request failed');return r.json();}).then(function(){f.innerHTML="<p style='font-size:1.1rem;'>You're in — we got your signup. Check your email for next steps.</p>";}).catch(function(){btn.disabled=false;btn.textContent='Send Signup By Email';if(status)status.textContent='Something went wrong — please email djfilthyrichinfo@gmail.com directly to sign up.';});});
 </script>
 </body>
 </html>
