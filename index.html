@@ -28,6 +28,7 @@ a{color:var(--text);text-decoration:none;}
 .brand span{background:var(--accent);color:#fff;padding:2px 8px;}
 nav{display:flex;flex-wrap:wrap;gap:22px;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;}
 nav a:hover{color:var(--accent2);}
+nav a.active{color:var(--accent2);}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px;}
 .btn{display:inline-block;padding:12px 26px;border-radius:8px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.9rem;border:1px solid transparent;cursor:pointer;}
 .btn-solid{background:var(--accent);color:#fff;}
@@ -38,167 +39,68 @@ nav a:hover{color:var(--accent2);}
 h1{font-size:clamp(2.6rem,7vw,4.8rem);line-height:1.02;font-weight:900;text-transform:uppercase;}
 .hero p{max-width:720px;margin:20px auto 0;color:var(--muted);font-size:1.1rem;}
 .hero .cta-row{justify-content:center;margin-top:28px;}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:28px;margin:28px auto;max-width:880px;}
-.badge{display:inline-block;background:var(--accent);color:#fff;font-weight:800;font-size:.75rem;letter-spacing:.14em;padding:5px 12px;border-radius:6px;text-transform:uppercase;}
-.card h2{font-size:1.8rem;text-transform:uppercase;margin:12px 0 4px;}
-.card .sub{color:var(--muted);}
-.divider{border-top:1px solid var(--border);margin:20px 0;}
-.label{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);}
-.playrow{display:flex;align-items:center;gap:16px;margin-top:14px;flex-wrap:wrap;}
-.play{width:64px;height:64px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex:0 0 auto;}
+.hero a{color:var(--accent2);}
+#nextMonday{margin-top:14px;color:var(--text);font-weight:700;}
+.proof{text-align:center;color:var(--muted);padding:18px 20px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
 section{padding:44px 0 8px;}
 .section-head{text-align:left;margin-bottom:20px;}
 .section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);text-transform:uppercase;line-height:1.1;}
-.banner{border-radius:18px;padding:36px 28px;background:linear-gradient(135deg,#1B1035 0%,#050816 60%);border:1px solid var(--border);margin-bottom:22px;}
-.flyer{max-width:100%;height:auto;display:block;border-radius:12px;margin-bottom:18px;}
-.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;}
-.gcard{background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;}
-.gcard video{width:100%;height:auto;display:block;background:#000;}
-.gcard img{width:100%;height:320px;object-fit:cover;display:block;}
-.gcap{padding:12px 14px;color:var(--muted);font-size:.95rem;}
-.gcap a{color:var(--accent2);}
-.banner h3{font-size:1.9rem;text-transform:uppercase;line-height:1.15;}
-.banner p{color:var(--muted);max-width:640px;margin:10px 0 18px;}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
 @media(max-width:760px){.grid2{grid-template-columns:1fr;}}
-.pkg{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:28px;}
-.pkg.featured{border-color:var(--accent);}
-.price{font-size:3rem;font-weight:900;line-height:1;}
-.price small{font-size:1rem;color:var(--muted);font-weight:600;}
-.pkg ul{list-style:none;margin:16px 0 22px;color:var(--muted);}
-.pkg li{padding:7px 0;border-bottom:1px solid var(--border);}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
-@media(max-width:760px){.steps{grid-template-columns:1fr;}}
-.step{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px;}
-.step b{color:var(--accent2);font-size:1.4rem;}
-form .field{margin-bottom:16px;}
-label{display:block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px;color:var(--muted);}
-input,textarea{width:100%;background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:13px;color:var(--text);font-size:1rem;}
-.radio-card{display:flex;gap:10px;align-items:flex-start;background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:14px;margin-bottom:10px;}
-.radio-card input{width:auto;margin-top:4px;}
-.note{color:var(--muted);font-size:.9rem;margin-top:12px;}
-footer{border-top:1px solid var(--border);margin-top:56px;padding:36px 0 44px;text-align:left;color:var(--muted);}
-footer .brand{color:var(--text);margin-bottom:8px;}
-.socials{display:flex;gap:16px;flex-wrap:wrap;margin-top:14px;}
-.socials a{color:var(--accent2);}
+.event{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:28px;}
+.event h3{font-size:1.5rem;text-transform:uppercase;margin:10px 0 8px;}
+.event p{color:var(--muted);margin-bottom:16px;}
+.badge{display:inline-block;background:var(--accent);color:#fff;font-weight:800;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px;}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;}
+.gcard{background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;}
+.gcard img{width:100%;height:320px;object-fit:cover;display:block;}
+.gcap{padding:12px 14px;color:var(--muted);font-size:.95rem;}
+footer{border-top:1px solid var(--border);margin-top:48px;padding:28px 0 40px;text-align:center;color:var(--muted);}
+.socials{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin:14px 0;}
+.socials a{color:var(--accent2);font-weight:700;}
 </style>
 </head>
 <body>
-<header class="topbar"><div class="wrap">
-<div class="toprow">
-<div><div class="brand-small">Coalition DJs · Weekly Showcase</div><div class="brand"><span>New Music</span> Mondays</div></div>
-<nav><a href="#showcase">Showcase</a><a href="#gallery">Gallery</a><a href="#packages">Packages</a><a href="#promo">Promo</a><a href="anniversary.html">Anniversary</a><a href="#signup">Sign Up</a><a href="#contact">Contact</a></nav>
-</div>
-<div class="cta-row"><a class="btn btn-solid" href="#signup">Sign Up To Perform</a><a class="btn btn-outline" href="mailto:djfilthyrichinfo@gmail.com">Email DJ Filthy Rich</a></div>
+<header class="topbar"><div class="wrap toprow">
+<div><div class="brand-small">DJ Filthy Rich · Coalition DJs</div><div class="brand">New Music <span>Mondays</span></div></div>
+<nav><a href="index.html" class="active">Home</a><a href="new-music-monday.html">New Music Monday</a><a href="anniversary.html">Anniversary</a><a href="gallery.html">Gallery</a><a href="new-music-monday.html#signup">Sign Up</a></nav>
 </div></header>
-
-<div class="hero wrap">
-<div class="eyebrow">Weekly Monday Showcase · Atlanta</div>
+<main class="wrap">
+<section class="hero">
+<div class="eyebrow">Every Monday Night In Atlanta</div>
 <h1>New Music Mondays</h1>
-<p>A weekly Monday showcase hosted by <strong>DJ Filthy Rich</strong> with the <strong>Coalition DJs</strong>. Perform your music live, get heard in the room, and hear back from working DJs.</p>
-<div class="cta-row"><a class="btn btn-solid" href="#signup">Sign Up To Perform</a><a class="btn btn-dark" href="#packages">See Packages</a><a class="btn btn-outline" href="#promo">Anniversary Promo</a></div>
+<p>Atlanta's weekly Monday artist showcase — hosted by DJ Filthy Rich with the Coalition DJs</p>
+<p>Every Monday at 8 PM — <a href="https://www.google.com/maps/search/?api=1&query=Stankonia+Studios+677+Antone+St+Atlanta+GA" target="_blank" rel="noopener">Stankonia Studios, 677 Antone St, Atlanta, GA</a></p>
+<p id="nextMonday">Next showcase: Monday</p>
+<div class="cta-row"><a class="btn btn-solid" href="new-music-monday.html#signup">Sign Up To Perform</a><a class="btn btn-outline" href="anniversary.html">19th Anniversary</a></div>
+</section>
+<div class="proof">Artists who've hit our stage: Skooly • Benny The Butcher • Kamillion • T.I. • Young Dro • Flippa T • Wookie2Real</div>
+<section>
+<div class="section-head"><div class="eyebrow">Two Ways To Hit The Stage</div><h2>Pick Your Night</h2></div>
+<div class="grid2">
+<div class="event"><span class="badge">Weekly</span><h3>New Music Monday</h3><p>Mondays at 8 PM<br>Stankonia Studios, Atlanta<br>Performance packages from $100</p><a class="btn btn-solid" href="new-music-monday.html">New Music Monday</a></div>
+<div class="event"><span class="badge">Jan 16 &amp; 18, 2027</span><h3>Coalition DJs 19th Anniversary</h3><p>Anniversary Weekend in Atlanta<br>Main Stage Monday, Jan 18, 2027<br>Believe Music Hall</p><a class="btn btn-outline" href="anniversary.html">19th Anniversary</a></div>
 </div>
-
-<div class="wrap" id="showcase">
-<div class="card">
-<span class="badge">Every Monday</span>
-<h2>New Music Mondays Live Showcase</h2>
-<div class="sub">Hosted by DJ Filthy Rich with the Coalition DJs</div>
-<div class="divider"></div>
-<div class="label">Next Showcase</div>
-<p style="margin-top:8px;"><strong>Every Monday at 8 PM — <a href="https://www.google.com/maps/search/?api=1&query=Stankonia+Studios+677+Antone+St+Atlanta+GA" target="_blank" rel="noopener" style="color:var(--accent2);">Stankonia Studios, 677 Antone St, Atlanta, GA</a></strong><br><span id="nextMonday"></span></p>
-<p style="margin-top:8px;">Every Monday. Slots are booked by email — send your signup to lock in your performance slot.</p>
-<div class="playrow"><a class="play" href="#signup" aria-label="Sign up to perform">&#9654;</a><div><strong>Ready to perform?</strong><br><span style="color:var(--muted);">Choose a package below, then email your signup.</span></div></div>
-<div class="divider"></div>
-<div class="label">What Artists Get</div>
-<p style="margin-top:8px;color:var(--muted);">A live performance slot on a Monday showcase · Coalition DJs feedback with the $300 package · A room built for new music</p>
-</div>
-</div>
-
-<section class="wrap" id="gallery">
-<div class="section-head"><div class="eyebrow">From The Stage</div><h2>New Music Mondays In Action</h2><p style="color:var(--muted);margin-top:10px;">Real performances from the Monday showcase — hosted by DJ Filthy Rich with the Coalition DJs.</p></div>
+</section>
+<section>
+<div class="section-head"><div class="eyebrow">From The Stage</div><h2>Gallery</h2></div>
 <div class="gallery-grid">
-<div class="gcard"><video controls preload="none" poster="nmm-skooly-performance.jpg" src="nmm-skooly-performance.mp4" aria-label="Skooly performing live at New Music Mondays"></video><div class="gcap">Skooly — live at New Music Mondays</div></div>
-<div class="gcard"><video controls preload="none" poster="nmm-benny-the-butcher-performance.jpg" src="nmm-benny-the-butcher-performance.mp4" aria-label="Benny The Butcher performing live at New Music Mondays"></video><div class="gcap">Benny The Butcher — live at New Music Mondays</div></div>
-<div class="gcard"><video controls preload="none" poster="nmm-kamillion-performance.jpg" src="nmm-kamillion-performance.mp4" aria-label="Kamillion performing live at New Music Mondays"></video><div class="gcap">Kamillion — live at New Music Mondays</div></div>
-<div class="gcard"><a href="https://www.instagram.com/reel/Dcd6cYPuAQM/" target="_blank" rel="noopener"><img src="nmm-benny-the-butcher-pullup.jpg" alt="Benny The Butcher pulls up at New Music Mondays" loading="lazy"></a><div class="gcap">Benny The Butcher pulls up</div></div>
-<div class="gcard"><a href="https://www.instagram.com/reel/DgS_5tDSKyR/" target="_blank" rel="noopener"><img src="nmm-wookie2real-soda-pop-performance.jpg" alt="Wookie2Real performing Soda Pop live at New Music Mondays" loading="lazy"></a><div class="gcap">Wookie2Real — Soda Pop live</div></div>
-<div class="gcard"><a href="https://www.instagram.com/reel/Da8bcR_oalc/" target="_blank" rel="noopener"><img src="nmm-all-female-monday-interviews.jpg" alt="All Female Monday interviews at New Music Mondays" loading="lazy"></a><div class="gcap">All Female Monday — interviews</div></div>
-<div class="gcard"><a href="https://www.instagram.com/p/DgI8mx6j89i/" target="_blank" rel="noopener"><img src="nmm-max-b-anniversary-flyer.jpg" alt="Max B Coalition DJs 19th Anniversary flyer" loading="lazy"></a><div class="gcap">Max B — 19th Anniversary</div></div>
-<div class="gcard"><a href="https://www.instagram.com/p/Df5ARpgFFQy/" target="_blank" rel="noopener"><img src="nmm-nmm-anniversary-chance-flyer.jpg" alt="New Music Mondays anniversary stage chance flyer" loading="lazy"></a><div class="gcap">Your chance at the anniversary stage</div></div>
-<div class="gcard"><a href="https://www.instagram.com/p/DgN0eomSZdj/" target="_blank" rel="noopener"><img src="nmm-coalition-19th-anniversary-flyer.jpg" alt="Coalition DJs 19th Anniversary flyer" loading="lazy"></a><div class="gcap">Coalition DJs 19th Anniversary</div></div>
-<div class="gcard"><a href="https://www.instagram.com/p/DYz0zJqIGen/" target="_blank" rel="noopener"><img src="nmm-nmm-stankonia-flyer.jpg" alt="New Music Monday at Stankonia flyer" loading="lazy"></a><div class="gcap">New Music Monday at Stankonia</div></div>
-<div class="gcard"><a href="https://www.instagram.com/reel/DecoP27PFxz/" target="_blank" rel="noopener"><img src="nmm-nmm-pumaday-performance.jpg" alt="Artist performing live at New Music Mondays" loading="lazy"></a><div class="gcap">Live at New Music Mondays</div></div>
-<div class="gcard"><a href="https://www.instagram.com/reel/DXM-kOlkTAM/" target="_blank" rel="noopener"><img src="nmm-nmm-420-edition-promo.jpg" alt="New Music Mondays 420 Edition promo" loading="lazy"></a><div class="gcap">420 Edition</div></div>
+<div class="gcard"><a href="gallery.html"><img src="nmm-skooly-performance.jpg" alt="Skooly performing live at New Music Mondays"></a><div class="gcap">Skooly — live at New Music Mondays</div></div>
+<div class="gcard"><a href="gallery.html"><img src="nmm-benny-the-butcher-performance.jpg" alt="Benny The Butcher performing live at New Music Mondays"></a><div class="gcap">Benny The Butcher — live at New Music Mondays</div></div>
+<div class="gcard"><a href="gallery.html"><img src="nmm-kamillion-performance.jpg" alt="Kamillion performing live at New Music Mondays"></a><div class="gcap">Kamillion — live at New Music Mondays</div></div>
+<div class="gcard"><a href="gallery.html#anniversary"><img src="anniv-ti-surprise-performance.jpg" alt="T.I. surprise performance at the Coalition DJs Anniversary"></a><div class="gcap">T.I. — surprise anniversary performance</div></div>
 </div>
+<div class="cta-row"><a class="btn btn-solid" href="gallery.html">View Gallery</a></div>
 </section>
-
-<section class="wrap" id="promo">
-<div class="section-head"><div class="eyebrow">Special Promo</div><h2>Coalition DJs 19th Anniversary</h2></div>
-<div class="banner">
-<img class="flyer" src="Coalition_DJs_19th_Anniversary_Weekend.png" alt="Coalition DJs 19th Anniversary Weekend — Atlanta, Saturday 1/16 and Monday 1/18">
-<h3>A Chance At A Free Main-Stage Slot</h3>
-<p>Artists who sign up for New Music Mondays will be considered for a free main-stage performance slot at the Coalition DJs 19th Anniversary on <strong>Monday, January 18, 2027</strong>. Our team will pick from those signups — signing up does not guarantee a slot.</p>
-<a class="btn btn-solid" href="anniversary.html">Sign Up For Consideration</a>
-</div>
-</section>
-
-<section class="wrap">
-<div class="grid2">
-<div class="banner"><div class="eyebrow">The Showcase</div><h3>Perform Live On Mondays</h3><p>Bring your strongest records to a weekly Monday stage hosted by DJ Filthy Rich with the Coalition DJs.</p><a class="btn btn-outline" href="#packages">View Packages</a></div>
-<div class="banner"><div class="eyebrow">DJ Feedback</div><h3>Hear It From The DJs</h3><p>The $300 package includes Coalition DJs feedback, so you leave knowing how your music lands with the DJs in the room.</p><a class="btn btn-outline" href="#signup">Sign Up</a></div>
-</div>
-</section>
-
-<section class="wrap" id="packages">
-<div class="section-head"><div class="eyebrow">Performance Packages</div><h2>Choose Your Slot</h2></div>
-<div class="grid2">
-<div class="pkg featured"><span class="badge">Full Showcase</span><div class="price" style="margin-top:14px;">$300</div><ul><li>3 songs — verse/hook each</li><li><em>or</em> 2 full songs</li><li>Plus Coalition DJs feedback</li></ul><a class="btn btn-solid" href="mailto:djfilthyrichinfo@gmail.com?subject=New%20Music%20Mondays%20Signup%20-%20%24300%20Package">Sign Up — $300 Package</a></div>
-<div class="pkg"><span class="badge" style="background:var(--surface2);border:1px solid var(--border);">Single Song</span><div class="price" style="margin-top:14px;">$100</div><ul><li>1 song performance slot</li><li>Weekly Monday showcase</li><li>Hosted by DJ Filthy Rich with the Coalition DJs</li></ul><a class="btn btn-dark" href="mailto:djfilthyrichinfo@gmail.com?subject=New%20Music%20Mondays%20Signup%20-%20%24100%20Package">Sign Up — $100 Package</a></div>
-</div>
-</section>
-
-<section class="wrap">
-<div class="section-head"><div class="eyebrow">How It Works</div><h2>Three Steps To The Stage</h2></div>
-<div class="steps">
-<div class="step"><b>1</b><h3 style="margin:8px 0;">Pick a package</h3><p style="color:var(--muted);">Choose the $300 full showcase or the $100 single-song slot.</p></div>
-<div class="step"><b>2</b><h3 style="margin:8px 0;">Email your signup</h3><p style="color:var(--muted);">Send your artist name, package choice, and a link to your music to djfilthyrichinfo@gmail.com.</p></div>
-<div class="step"><b>3</b><h3 style="margin:8px 0;">Perform on Monday</h3><p style="color:var(--muted);">Take the stage at the weekly Monday showcase hosted by DJ Filthy Rich with the Coalition DJs.</p></div>
-</div>
-</section>
-
-<section class="wrap" id="signup">
-<div class="card" style="max-width:880px;">
-<div class="eyebrow">Sign Up</div>
-<h2>Performance Signup</h2>
-<p class="sub" style="margin-bottom:20px;">Fill this in and send it by email. Signup and contact email: <a href="mailto:djfilthyrichinfo@gmail.com" style="color:var(--accent2);">djfilthyrichinfo@gmail.com</a></p>
-<form id="signupForm">
-<div class="field"><label for="artist">Artist Name</label><input id="artist" name="artist" required></div>
-<div class="field"><label for="email">Your Email</label><input id="email" name="email" type="email" required></div>
-<div class="field"><label for="instagram">Instagram Handle</label><input id="instagram" name="instagram" placeholder="@yourhandle"></div>
-<div class="field"><label for="phone">Phone Number</label><input id="phone" name="phone" type="tel"></div>
-<div class="field"><label>Package</label>
-<label class="radio-card"><input type="radio" name="pkg" value="$300 Package - 3 songs verse/hook each or 2 full songs + Coalition DJs feedback" checked><span><strong>$300 Package</strong><br><span style="color:var(--muted);">3 songs (verse/hook each) or 2 full songs + Coalition DJs feedback</span></span></label>
-<label class="radio-card"><input type="radio" name="pkg" value="$100 Package - 1 song"><span><strong>$100 Package</strong><br><span style="color:var(--muted);">1 song</span></span></label></div>
-<div class="field"><label for="music">Link To Your Music</label><input id="music" name="music" placeholder="https://"></div>
-<div class="field"><label for="msg">Anything Else</label><textarea id="msg" name="msg" rows="4"></textarea></div>
-<button class="btn btn-solid" type="submit">Send Signup By Email</button>
-<p id="formStatus" class="note" role="status"></p>
-<p class="note">Your signup is sent to djfilthyrichinfo@gmail.com. You can also email djfilthyrichinfo@gmail.com directly.</p>
-</form>
-</div>
-</section>
-
-<footer id="contact"><div class="wrap">
-<div class="brand"><span>New Music</span> Mondays</div>
-<p>New music, every Monday — hosted by DJ Filthy Rich with the Coalition DJs.</p>
-<p style="margin-top:10px;">Contact / signup: <a href="mailto:djfilthyrichinfo@gmail.com" style="color:var(--accent2);">djfilthyrichinfo@gmail.com</a></p>
-<p class="socials"><a href="https://www.instagram.com/dj_filthyrich" target="_blank" rel="noopener">@dj_filthyrich</a><a href="https://www.instagram.com/coalitiondjsatl" target="_blank" rel="noopener">@coalitiondjsatl</a><a href="https://www.instagram.com/newmusicmondaysatl" target="_blank" rel="noopener">@newmusicmondaysatl</a></p>
-<p style="margin-top:14px;font-size:.85rem;">&copy; 2026 New Music Mondays. All rights reserved.</p>
+</main>
+<footer><div class="wrap">
+<div>New Music Mondays — hosted by DJ Filthy Rich with the Coalition DJs</div>
+<div class="socials"><a href="https://www.instagram.com/dj_filthyrich" target="_blank" rel="noopener">@dj_filthyrich</a><a href="https://www.instagram.com/coalitiondjsatl" target="_blank" rel="noopener">@coalitiondjsatl</a><a href="https://www.instagram.com/newmusicmondaysatl" target="_blank" rel="noopener">@newmusicmondaysatl</a></div>
+<div>Contact: <a href="mailto:djfilthyrichinfo@gmail.com" style="color:var(--accent2)">djfilthyrichinfo@gmail.com</a></div>
 </div></footer>
 <script>
-(function(){var d=new Date();var add=(8-d.getDay())%7;if(add===0)add=7;d.setDate(d.getDate()+add);var el=document.getElementById('nextMonday');if(el){el.textContent='Next showcase: Monday, '+d.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});}})();
-document.getElementById('signupForm').addEventListener('submit',function(e){e.preventDefault();var f=e.target;var btn=f.querySelector('button[type="submit"]');var status=document.getElementById('formStatus');btn.disabled=true;btn.textContent='Sending…';if(status)status.textContent='Sending…';var payload={'Artist Name':document.getElementById('artist').value,'Email':document.getElementById('email').value,'Instagram Handle':document.getElementById('instagram').value,'Phone Number':document.getElementById('phone').value,'Package':document.querySelector('input[name="pkg"]:checked').value,'Music Link':document.getElementById('music').value,'Message':document.getElementById('msg').value,'_subject':'New Music Monday Signup','_template':'table'};fetch('https://formsubmit.co/ajax/djfilthyrichinfo@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)}).then(function(r){if(!r.ok)throw new Error('Request failed');return r.json();}).then(function(){f.innerHTML="<p style='font-size:1.1rem;'>You're in — we got your signup. Check your email for next steps.</p>";}).catch(function(){btn.disabled=false;btn.textContent='Send Signup By Email';if(status)status.textContent='Something went wrong — please email djfilthyrichinfo@gmail.com directly to sign up.';});});
+function nextMonday8pm(){var now=new Date();var d=new Date(now.getFullYear(),now.getMonth(),now.getDate(),20,0,0,0);var add=(8-d.getDay())%7;d.setDate(d.getDate()+add);if(d<=now){d.setDate(d.getDate()+7);}return d;}
+var nm=nextMonday8pm();document.getElementById('nextMonday').textContent='Next showcase: Monday, '+nm.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
 </script>
 </body>
 </html>
