@@ -74,7 +74,7 @@ footer .brand{color:var(--text);margin-bottom:8px;}
 .socials a{color:var(--accent2);}
 .sticky-signup{display:none;}
 @media(max-width:760px){.sticky-signup{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;text-align:center;}}
-</style>
+.stats{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:20px 0;}.stat{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 22px;text-align:center;min-width:160px;}.stat b{font-size:1.3rem;color:#FFFFFF;}.quote{background:var(--surface);border:1px solid var(--border);border-left:6px solid var(--accent);border-radius:16px;padding:26px;}.quote blockquote{font-size:1.25rem;line-height:1.5;}.quote cite{display:block;margin-top:12px;color:var(--accent2);font-style:normal;font-weight:800;}.quote a{color:var(--accent2);text-decoration:underline;}.addon{margin-top:20px;} </style>
 </head>
 <body>
 <header class="topbar"><div class="wrap">
@@ -94,7 +94,7 @@ footer .brand{color:var(--text);margin-bottom:8px;}
 </div>
 
 <section class="wrap">
-<div class="section-head"><div class="eyebrow">How It Works</div><h2>How It Works</h2></div>
+<div class="stats"><div class="stat"><b>700+ Mondays</b></div><div class="stat"><b>7,000+ performers</b></div><div class="stat"><b>19 years of Coalition DJs</b></div></div><div class="section-head"><div class="eyebrow">How It Works</div><h2>How It Works</h2></div>
 <div class="steps">
 <div class="step"><b>1</b><h3 style="margin:8px 0;">Sign up below</h3><p style="color:var(--muted);">Fill out the signup form below.</p></div>
 <div class="step"><b>2</b><h3 style="margin:8px 0;">Lock your spot</h3><p style="color:var(--muted);">We'll confirm your spot by email.</p></div>
@@ -105,10 +105,10 @@ footer .brand{color:var(--text);margin-bottom:8px;}
 <section class="wrap" id="packages">
 <div class="section-head"><div class="eyebrow">Performance Packages</div><h2>Choose Your Slot</h2></div>
 <div class="grid2">
-<div class="pkg featured"><span class="badge">Full Showcase</span><div class="price" style="margin-top:14px;">$300</div><ul><li>3 songs — verse/hook each</li><li><em>or</em> 2 full songs</li><li>Plus Coalition DJs feedback</li><li>Artist + 2 free guests</li></ul><a class="btn btn-solid" href="#signup">Sign Up — $300 Package</a></div>
-<div class="pkg"><span class="badge" style="background:var(--surface2);border:1px solid var(--border);">Single Song</span><div class="price" style="margin-top:14px;">$100</div><ul><li>1 song performance slot</li><li>Weekly Monday showcase</li><li>Hosted by DJ Filthy Rich with the Coalition DJs</li><li>Artist + 2 free guests</li></ul><a class="btn btn-dark" href="#signup">Sign Up — $100 Package</a></div>
+<div class="pkg featured"><span class="badge">Full Showcase</span><div class="price" style="margin-top:14px;">$300</div><ul><li>3 songs — verse/hook each</li><li><em>or</em> 2 full songs</li><li>Plus Coalition DJs feedback</li><li>Artist + 2 free guests</li><li>Flyer posted on the Coalition DJs Instagram page</li></ul><a class="btn btn-solid" href="#signup">Sign Up — $300 Package</a></div>
+<div class="pkg"><span class="badge" style="background:var(--surface2);border:1px solid var(--border);">Single Song</span><div class="price" style="margin-top:14px;">$100</div><ul><li>1 song performance slot</li><li>Weekly Monday showcase</li><li>Hosted by DJ Filthy Rich with the Coalition DJs</li><li>Artist + 2 free guests</li><li>Flyer posted on the Coalition DJs Instagram page</li></ul><a class="btn btn-dark" href="#signup">Sign Up — $100 Package</a></div>
 </div>
-<p class="note">Payment: Cash App $DJFilthyRich. Sign up first — we'll confirm your spot and payment details by email.</p></section>
+<p class="note">Payment: Cash App $DJFilthyRich. Sign up first — we'll confirm your spot and payment details by email.</p><div class="pkg addon"><span class="badge">Add-On</span><h3 style="margin-top:12px;">Mic Drop: Back In The Booth — $200 add-on</h3><p style="color:var(--muted);margin-top:8px;">Add a short interview to your performance night.</p><a class="btn btn-outline" href="#signup" style="margin-top:14px;">Add It At Signup</a></div></section>
 
 <section class="wrap">
 <div class="banner">
@@ -119,7 +119,7 @@ footer .brand{color:var(--text);margin-bottom:8px;}
 </div>
 </section>
 
-<section class="wrap"><div class="banner"><div class="eyebrow">Featured</div><h3>Killer Mike on New Music Mondays</h3><p>Killer Mike speaks on how essential Coalition DJs' New Music Mondays is</p><p><a href="gallery.html" style="color:var(--accent2);">Killer Mike on New Music Mondays — see it in the gallery</a></p></div></section><section class="wrap" id="signup">
+<section class="wrap"><div class="banner"><div class="eyebrow">Featured</div><h3>Killer Mike on New Music Mondays</h3><div class="quote"><blockquote>"Killer Mike speaks on how essential Coalition DJs' New Music Mondays is"</blockquote><cite>— Killer Mike</cite><p style="margin-top:12px;"><a href="gallery.html">Watch the clip in the gallery</a></p></div></div></section><section class="wrap" id="signup">
 <div class="card" style="max-width:880px;">
 <div class="eyebrow">Sign Up</div>
 <h2>Performance Signup</h2>
@@ -132,7 +132,7 @@ footer .brand{color:var(--text);margin-bottom:8px;}
 <div class="field"><label>Package</label>
 <label class="radio-card"><input type="radio" name="pkg" value="$300 Package - 3 songs verse/hook each or 2 full songs + Coalition DJs feedback" checked><span><strong>$300 Package</strong><br><span style="color:var(--muted);">3 songs (verse/hook each) or 2 full songs + Coalition DJs feedback</span></span></label>
 <label class="radio-card"><input type="radio" name="pkg" value="$100 Package - 1 song"><span><strong>$100 Package</strong><br><span style="color:var(--muted);">1 song</span></span></label></div>
-<div class="field"><label for="music">Link To Your Music</label><input id="music" name="music" placeholder="https://"></div>
+<div class="field"><label>Add-On</label><label class="radio-card"><input type="checkbox" id="micdrop" name="micdrop"><span><strong>Add Mic Drop: Back In The Booth (+$200)</strong></span></label></div><div class="field"><label for="music">Link To Your Music</label><input id="music" name="music" placeholder="https://"></div>
 <div class="field"><label for="msg">Anything Else</label><textarea id="msg" name="msg" rows="4"></textarea></div>
 <button class="btn btn-solid" type="submit">Send Signup</button>
 <p id="formStatus" class="note" role="status"></p>
@@ -146,7 +146,7 @@ footer .brand{color:var(--text);margin-bottom:8px;}
 <details><summary>When and where is New Music Monday?</summary><p>Every Monday at 8 PM at <a href="https://www.google.com/maps/search/?api=1&amp;query=Stankonia+Studios+677+Antone+St+Atlanta+GA" target="_blank" rel="noopener" style="color:var(--accent2);">Stankonia Studios, 677 Antone St, Atlanta, GA</a>.</p></details>
 <details><summary>How do I pay?</summary><p>Cash App $DJFilthyRich. Sign up first — we'll confirm your spot and payment details by email.</p></details>
 <details><summary>Do I get feedback?</summary><p>Yes — the $300 package includes Coalition DJs feedback.</p></details>
-<details><summary>Can I bring guests?</summary><p>Yes — all performing artists get 2 free guests at New Music Monday (artist + 2 free guests).</p></details>
+<details><summary>Can I bring guests?</summary><p>Yes — all performing artists get 2 free guests at New Music Monday (artist + 2 free guests).</p></details><details><summary>What time should I arrive?</summary><p>Arrive by 7:30 PM — doors/show start at 8 PM.</p></details><details><summary>How do I send my music?</summary><p>Have your music ready as an MP3 to AirDrop at the venue, or email it when you pay to lock your spot.</p></details><details><summary>Can I reschedule?</summary><p>Yes — if you need to move your date, let us know and we'll reschedule you.</p></details>
 </section>
 
 <footer id="contact"><div class="wrap">
@@ -163,7 +163,7 @@ var target=nextMonday8pm();
 var nm=document.getElementById('nextMonday');if(nm){nm.textContent='Next showcase: Monday, '+target.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});}
 function tick(){var diff=target-new Date();if(diff<0){target=nextMonday8pm();diff=target-new Date();}var days=Math.floor(diff/86400000);var hours=Math.floor(diff%86400000/3600000);var mins=Math.floor(diff%3600000/60000);var secs=Math.floor(diff%60000/1000);var el=document.getElementById('countdown');if(el){el.textContent='Countdown: '+days+'d '+hours+'h '+mins+'m '+secs+'s';}}
 tick();setInterval(tick,1000);
-document.getElementById('signupForm').addEventListener('submit',function(e){e.preventDefault();var f=e.target;var btn=f.querySelector('button[type="submit"]');var status=document.getElementById('formStatus');btn.disabled=true;btn.textContent='Sending…';if(status)status.textContent='Sending…';var payload={'Artist Name':document.getElementById('artist').value,'Email':document.getElementById('email').value,'Instagram Handle':document.getElementById('instagram').value,'Phone Number':document.getElementById('phone').value,'Package':document.querySelector('input[name="pkg"]:checked').value,'Music Link':document.getElementById('music').value,'Message':document.getElementById('msg').value,'_subject':'New Music Monday Signup','_template':'table'};fetch('https://formsubmit.co/ajax/djfilthyrichinfo@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)}).then(function(r){if(!r.ok)throw new Error('Request failed');return r.json();}).then(function(){f.innerHTML="<p style='font-size:1.1rem;'>You're in — we got your signup. Check your email for next steps.</p>";}).catch(function(){btn.disabled=false;btn.textContent='Send Signup';if(status)status.textContent='Something went wrong — please try again.';});});
+document.getElementById('signupForm').addEventListener('submit',function(e){e.preventDefault();var f=e.target;var btn=f.querySelector('button[type="submit"]');var status=document.getElementById('formStatus');btn.disabled=true;btn.textContent='Sending…';if(status)status.textContent='Sending…';var payload={'Artist Name':document.getElementById('artist').value,'Email':document.getElementById('email').value,'Instagram Handle':document.getElementById('instagram').value,'Phone Number':document.getElementById('phone').value,'Package':document.querySelector('input[name="pkg"]:checked').value,'Mic Drop Add-On':document.getElementById('micdrop').checked?'Yes (+$200)':'No','Music Link':document.getElementById('music').value,'Message':document.getElementById('msg').value,'_subject':'New Music Monday Signup','_template':'table'};fetch('https://formsubmit.co/ajax/djfilthyrichinfo@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)}).then(function(r){if(!r.ok)throw new Error('Request failed');return r.json();}).then(function(){f.innerHTML="<p style='font-size:1.1rem;'>You're in — we got your signup. Check your email for next steps.</p>";}).catch(function(){btn.disabled=false;btn.textContent='Send Signup';if(status)status.textContent='Something went wrong — please try again.';});});
 </script>
 </body>
 </html>
